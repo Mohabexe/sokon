@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-indian-red: #C17063;
+  --color-wheat: #E3CAA2;
+  --color-tan: #947E57;
+  --color-cadetblue: #739282;
+  --color-dark-slate-gray: #35394D;
+  --font-header: var(--font-poppins), var(--font-roboto), Arial, sans-serif;
+  --font-body: var(--font-inter), Arial, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
